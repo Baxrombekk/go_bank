@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/bank.iml" filepath="$PROJECT_DIR$/.idea/bank.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/my_golang.iml" filepath="$PROJECT_DIR$/.idea/my_golang.iml" />
+>>>>>>> 12a17ed26d151e987d6e2f6a32a6d72ef5090f36
     </modules>
   </component>
 </project>
